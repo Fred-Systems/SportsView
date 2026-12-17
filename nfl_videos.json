@@ -1,6 +1,12 @@
 {
   "videos": [
     {
+      "id": "qqStVYGYrYI",
+      "title": "NFL Inspire Change | Built Not Born",
+      "publishedAt": "",
+      "thumbnail": "https://i.ytimg.com/vi/qqStVYGYrYI/hqdefault.jpg"
+    },
+    {
       "id": "LdvH6Z3VOlY",
       "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
       "publishedAt": "",
@@ -158,7 +164,7 @@
     },
     {
       "id": "flKrtEswDKM",
-      "title": "Sneak to the Quarterback or It Doesn't Count | NFL R2EZ powered by Verizon",
+      "title": "3 Shots to Get Past an NFL All-Pro Undetected | NFL R2EZ powered by Verizon",
       "publishedAt": "",
       "thumbnail": "https://i.ytimg.com/vi/flKrtEswDKM/hqdefault.jpg"
     },
@@ -593,12 +599,6 @@
       "title": "Joe Burrow vs Patrick Mahomes + Sam LaPorta to Stay with Lions | The NFL Report",
       "publishedAt": "",
       "thumbnail": "https://i.ytimg.com/vi/Wr0uwarHyMY/hqdefault.jpg"
-    },
-    {
-      "id": "dzc9Ww9DUjo",
-      "title": "Full Week 14 Game Previews | 2026 Season",
-      "publishedAt": "",
-      "thumbnail": "https://i.ytimg.com/vi/dzc9Ww9DUjo/hqdefault.jpg"
     }
   ]
 }
