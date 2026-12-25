@@ -1,6 +1,12 @@
 {
   "videos": [
     {
+      "id": "cipw2PeKWek",
+      "title": "C.J. Stroud hits Foster Moreau in the back of the endzone for a TD!!",
+      "publishedAt": "",
+      "thumbnail": "https://i.ytimg.com/vi/cipw2PeKWek/hqdefault.jpg"
+    },
+    {
       "id": "26Yy2s0FNro",
       "title": "The NFL Naughty or Nice List + Bucky Brooks Joins the Show | The NFL Report",
       "publishedAt": "",
@@ -593,12 +599,6 @@
       "title": "Love takes it himself for the Touchdown",
       "publishedAt": "",
       "thumbnail": "https://i.ytimg.com/vi/b_8skQF1xaA/hqdefault.jpg"
-    },
-    {
-      "id": "BCMkABcnpKE",
-      "title": "Can't guard Tee",
-      "publishedAt": "",
-      "thumbnail": "https://i.ytimg.com/vi/BCMkABcnpKE/hqdefault.jpg"
     }
   ]
 }
